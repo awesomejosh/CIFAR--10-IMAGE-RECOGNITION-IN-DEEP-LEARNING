@@ -1,2 +1,3 @@
 # CIFAR--10-IMAGE-RECOGNITION-IN-DEEP-LEARNING
 The main purpose of this lab was to build a Convolutional Neural Network (CNN) in PyTorch from scratch to classify images from the CIFAR-10 dataset. CIFAR-10 consists of 50,000 32x32 color images divided evenly across 10 distinct classes (airplane, automobile, bird, cat, deer, dog, frog, horse, ship, and truck).
+Hyperparameter tuning is super important in deep learning because the default settings rarely give you the best performance. Small changes to how many layers you use, which activation function you pick, how big your mini-batches are, or which optimization algorithm you run can completely change how fast your network learns, whether it gets stuck, or if it overfits the training data.
